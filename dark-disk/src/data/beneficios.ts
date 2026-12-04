@@ -169,9 +169,9 @@ export const beneficios: Beneficio[] = [
     pergunta: "Vai ter, teve ou adotou um filho?",
     resumo: "Para quem teve um filho, adotou ou recebeu a guarda para adoção: 120 dias de benefício.",
     overline: "Salário-maternidade · INSS",
-    title: "Salário-maternidade: 120 dias, quem tem direito e carência | Macedo Neto Advocacia",
+    title: "Salário-maternidade: 120 dias, sem carência, quem tem direito | Macedo Neto Advocacia",
     description:
-      "Salário-maternidade do INSS: 120 dias de benefício para parto, adoção ou guarda. Veja quem tem direito, a carência de cada tipo de trabalho e o que fazer se o pedido foi negado.",
+      "Salário-maternidade do INSS: 120 dias de benefício para parto, adoção ou guarda. Não exige carência: basta ser segurada na gestação ou no parto. Veja quem tem direito, os documentos e o que fazer se o pedido foi negado.",
     lead:
       "Quem tem um filho, adota ou recebe a guarda para adoção pode ter direito a 120 dias de benefício do INSS. Vale para quem tem carteira assinada, é autônoma, contribui por conta própria ou trabalha no campo. A gente confere o seu caso e explica o que fazer.",
     whatsapp: "Olá! Gostaria de saber se tenho direito ao salário-maternidade.",
@@ -184,7 +184,7 @@ export const beneficios: Beneficio[] = [
       id: "maternidade",
       overline: "Como funciona",
       titulo: "Quem tem direito",
-      lead: "São 120 dias de benefício. O que muda de caso para caso é o tipo de trabalho e a carência. Veja:",
+      lead: "São 120 dias de benefício, sem carência. O que conta é ser segurada do INSS durante a gestação ou no parto. Veja:",
     },
     documentos: [
       "Documento com foto e CPF",
@@ -196,7 +196,7 @@ export const beneficios: Beneficio[] = [
     ],
     passos: [
       { title: "Conversa pelo WhatsApp", text: "Você conta a sua situação e tira as primeiras dúvidas, sem sair de casa." },
-      { title: "Conferência da carência", text: "Vemos o seu tipo de trabalho, as contribuições e a data do parto ou da adoção, para saber se a carência está completa." },
+      { title: "Conferência da qualidade de segurada", text: "Vemos o seu tipo de trabalho, as contribuições e a data do parto ou da adoção, para confirmar que você era segurada do INSS nessa época." },
       { title: "Pedido no INSS", text: "Fazemos o pedido e acompanhamos. Se for negado, analisamos o recurso ou a ação." },
     ],
     perguntas: [
@@ -213,7 +213,7 @@ export const beneficios: Beneficio[] = [
       {
         pergunta: "Sou trabalhadora rural. Como funciona?",
         resposta:
-          "É preciso comprovar 10 meses de atividade rural. Declaração do sindicato, notas de produtor e documentos da terra ajudam a provar o trabalho no campo.",
+          "Não é preciso cumprir carência. Basta comprovar que você trabalhava no campo durante a gestação ou no parto. Declaração do sindicato, notas de produtor e documentos da terra ajudam a provar o trabalho rural.",
       },
       {
         pergunta: "Pai ou mãe adotivos também podem receber?",

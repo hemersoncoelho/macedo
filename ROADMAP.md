@@ -13,9 +13,9 @@
 - ✅ Remover o starter do Astro
 - ✅ "Como podemos ajudar" — `ServiceCard` ×5 + cartão "Não sabe qual é o seu caso?"
 - ✅ "Como funciona" — `Steps`, âncora `#como-funciona`
-- ⬜ "Outras áreas" — Bancário, Contratos, Trabalho, Notarial/Registral (⛔ lista final)
+- ✅ "Outras áreas" (`#areas`) — Inventários e Regularização de imóveis (2026-12-03) · ⬜ páginas próprias; demais áreas ⛔ sem confirmação
 - ✅ "O escritório" — chamada na home (foto da sala com `data-reveal-clip` + `.led-frame`, M2) → página `/escritorio`
-- ✅ "Equipe" em `/escritorio#equipe` — `LawyerCard` ×3 com iniciais (⛔ retratos e bios)
+- ✅ "Advogado" em `/escritorio#equipe` — `LawyerCard` só do Dr. Macedo (⛔ retrato e bio)
 - ✅ Prova social — `sections/Depoimentos.astro` (home + `/escritorio`), 3 trechos sem nome em `data/depoimentos.ts` (⛔ **autorização escrita dos 3 clientes antes de publicar**)
 - ✅ FAQ — `Accordion` + `AntiScamNotice`
 - ✅ CTA final (LED + marca d'água) · ⬜ mapa (⛔ endereço)
@@ -43,9 +43,9 @@
 
 ## Pendências do cliente ⛔ (bloqueiam partes acima)
 - [ ] **Logo em SVG** (o `Monogram.astro` é placeholder; afeta M1 e favicon)
-- [ ] WhatsApp, telefone, e-mail, CNPJ, endereço completo, cidade/UF, horário → `src/data/site.ts`
+- [x] E-mail, CNPJ, endereço, cidade/UF, horário (2026-12-03) · [ ] **WhatsApp/telefone** e dias de atendimento
 - [ ] Lista final de áreas (Consumidor? Família? Trabalho? Notarial?)
-- [ ] Fotos: fachada sem reflexo, sala sem fita azul, recepção, retratos dos 3 advogados + bios
+- [ ] Fotos: fachada sem reflexo, sala sem fita azul, recepção, retrato do Dr. Macedo + bio
 - [ ] Foto em alta da textura do mármore (substituir o gradiente `.bg-marmore`)
 - [ ] Decisão sobre depoimentos + autorizações; perfil no Google com avaliações?
 - [ ] Atua também no Piauí? Atende online/outras cidades?

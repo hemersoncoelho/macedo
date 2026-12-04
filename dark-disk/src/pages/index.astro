@@ -11,7 +11,7 @@ import Accordion from "../components/ui/Accordion.astro";
 import AntiScamNotice from "../components/ui/AntiScamNotice.astro";
 import CtaFinal from "../components/sections/CtaFinal.astro";
 import Button from "../components/ui/Button.astro";
-import Icon from "../components/ui/Icon.astro";
+import Icon, { type IconName } from "../components/ui/Icon.astro";
 import Depoimentos from "../components/sections/Depoimentos.astro";
 import { Picture } from "astro:assets";
 import salaFoto from "../assets/photos/escritorio-sala.jpg";
@@ -23,6 +23,26 @@ const passos = [
   { title: "Você chama no WhatsApp", text: "Conta a sua situação com as suas palavras. Sem formulário e sem complicação." },
   { title: "Analisamos o seu caso", text: "Conferimos documentos, requisitos e prazos e explicamos, em linguagem simples, o que dá para fazer." },
   { title: "Cuidamos do pedido", text: "Fazemos o pedido no INSS ou o recurso e acompanhamos o andamento." },
+];
+
+/** Outras áreas além do INSS. Informação geral, sem promessa de resultado (Provimento 205/2021). */
+const areas: { icon: IconName; titulo: string; pergunta: string; texto: string; whatsapp: string }[] = [
+  {
+    icon: "users",
+    titulo: "Inventários",
+    pergunta: "Alguém da família faleceu e deixou bens?",
+    texto:
+      "Cuidamos do inventário e da divisão dos bens entre os herdeiros: no cartório, quando a lei permite, ou na Justiça. Explicamos cada etapa e os documentos necessários.",
+    whatsapp: "Olá! Gostaria de falar sobre um inventário.",
+  },
+  {
+    icon: "home",
+    titulo: "Regularização de imóveis",
+    pergunta: "A casa ou o terreno não está no seu nome?",
+    texto:
+      "Vemos a situação do imóvel e o caminho para deixar a documentação em dia: escritura, registro em cartório, usucapião ou outra solução, conforme o caso.",
+    whatsapp: "Olá! Gostaria de falar sobre a regularização de um imóvel.",
+  },
 ];
 
 const perguntas = [
@@ -75,6 +95,28 @@ const perguntas = [
           </div>
         </div>
         <div class="bloco"><Button href="/previdenciario" variant="secondary">Ver todos os benefícios lado a lado</Button></div>
+      </div>
+    </section>
+
+    <!-- Outras áreas (além do INSS) -->
+    <section class="section tone-dark areas" id="areas">
+      <div class="container">
+        <SectionHeading
+          overline="Outras áreas"
+          title="Também cuidamos de"
+          lead="Além do INSS, o escritório atende questões de herança e de documentação de imóveis."
+        />
+        <div class="grid bloco" style="--grid-min: 19rem" data-reveal-group>
+          {areas.map((a) => (
+            <article class="area" data-reveal>
+              <Icon name={a.icon} size={32} />
+              <h3>{a.titulo}</h3>
+              <p class="area__pergunta">{a.pergunta}</p>
+              <p class="area__texto">{a.texto}</p>
+              <WhatsAppButton message={a.whatsapp} label="Falar sobre isso" />
+            </article>
+          ))}
+        </div>
       </div>
     </section>
 
@@ -151,6 +193,26 @@ const perguntas = [
   }
   .duvida p { margin: 0; font-family: var(--font-display); font-size: var(--text-h3); font-weight: 600; color: var(--branco); }
   .duvida :global(svg) { color: var(--madeira-400); }
+
+  /* Outras áreas */
+  .areas { background: var(--color-bg); }
+  .area {
+    display: grid;
+    align-content: start;
+    justify-items: start;
+    gap: var(--space-3);
+    height: 100%;
+    padding: var(--space-6) var(--space-5);
+    background: var(--color-surface);
+    border: var(--border-width) solid var(--color-border);
+    border-top: 3px solid var(--color-accent);
+    border-radius: var(--radius-md);
+  }
+  .area :global(svg) { color: var(--color-accent); }
+  .area h3 { margin: var(--space-2) 0 0; font-size: var(--text-h3); }
+  .area__pergunta { margin: 0; font-family: var(--font-display); font-weight: 600; }
+  .area__texto { margin: 0 0 var(--space-3); color: var(--color-text-muted); }
+  .area :global(.wa svg) { color: inherit; }
 
   /* O escritório (chamada para /escritorio) */
   .escritorio { display: grid; gap: var(--space-7); }

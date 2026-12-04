@@ -27,13 +27,14 @@ const infos = [
   { icon: "map-pin", titulo: "Endereço", texto: site.endereco },
   { icon: "home", titulo: "Como reconhecer", texto: site.fachada },
   { icon: "clock", titulo: "Horário", texto: site.horario },
+  { icon: "file", titulo: "E-mail", texto: site.email },
   { icon: "message", titulo: "Atendimento", texto: "Presencial no escritório e também pelo WhatsApp." },
 ] as const;
 ---
 
 <Layout
   title="O escritório | Macedo Neto Advocacia"
-  description="Conheça o escritório Macedo Neto: onde fica, as salas de atendimento e os advogados. Atendimento presencial e pelo WhatsApp."
+  description="Conheça o escritório Macedo Neto: onde fica, as salas de atendimento e o advogado. Atendimento presencial e pelo WhatsApp."
 >
   <SiteHeader />
 
@@ -129,11 +130,11 @@ const infos = [
     <section class="section" id="equipe">
       <div class="container">
         <SectionHeading
-          overline="Equipe"
+          overline="Advogado"
           title="Quem atende"
-          lead="Advogados inscritos na Ordem dos Advogados do Brasil, seccional do Maranhão."
+          lead="Advogado inscrito na Ordem dos Advogados do Brasil, seccional do Maranhão."
         />
-        <!-- PENDENTE: retratos e bios dos advogados (prop foto do LawyerCard). -->
+        <!-- PENDENTE: retrato e bio do advogado (prop foto do LawyerCard). -->
         <div class="equipe grid" style="--grid-min: 15rem" data-reveal-group>
           {site.advogados.map((a) => <LawyerCard nome={a.nome} oab={a.oab} />)}
         </div>
@@ -207,7 +208,7 @@ const infos = [
     font-family: var(--font-display); font-weight: 600;
   }
   .info dt :global(svg) { flex: none; color: var(--color-accent); }
-  .info dd { margin: 0; padding-left: calc(22px + var(--space-3)); color: var(--color-text-muted); }
+  .info dd { margin: 0; overflow-wrap: anywhere; padding-left: calc(22px + var(--space-3)); color: var(--color-text-muted); }
 
   /* Por dentro */
   .galeria { display: grid; gap: var(--space-4); margin-top: var(--space-7); }

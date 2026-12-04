@@ -15,16 +15,14 @@ export const site = {
   whatsapp: "5500000000000",
   whatsappMensagemPadrao: "Olá! Gostaria de falar com um advogado do escritório Macedo Neto.",
   instagram: "https://www.instagram.com/advocaciamacedoneto/",
-  // PENDENTE: endereço completo, cidade/UF, CNPJ, horário.
-  endereco: "Nº 108C — endereço completo PENDENTE",
-  horario: "Horário de atendimento PENDENTE",
+  endereco: "Rua Baima Serra, 108C, Centro — Lago da Pedra/MA",
+  horario: "Das 8h30 às 18h",
+  email: "macedonetoadvogado@gmail.com",
+  cnpj: "63.380.250/0001-09",
   // Como reconhecer a fachada (tirado da foto; confirmar se mudar).
   fachada: "Fachada preta com o letreiro de mármore “Macedo Neto”, número 108C.",
-  advogados: [
-    { nome: "Francimar Moura Macedo Neto", oab: "OAB/MA 31.307" },
-    { nome: "Victor Felipe Teixeira", oab: "OAB/MA 31.375" },
-    { nome: "Benedito Tomaz de Oliveira Neto", oab: "OAB/MA 30.308" },
-  ] satisfies Advogado[],
+  // Só o Dr. Macedo é advogado do escritório (os demais apenas alugam sala; não divulgar).
+  advogados: [{ nome: "Francimar Moura Macedo Neto", oab: "OAB/MA 31.307" }] satisfies Advogado[],
 } as const;
 
 export function whatsappUrl(mensagem: string = site.whatsappMensagemPadrao): string {

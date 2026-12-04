@@ -1,12 +1,15 @@
 # MEMORY.md — contexto para as próximas sessões
 
-> Atualizado em 2026-11-14. Registre aqui decisões tomadas e o estado atual; o plano de trabalho fica em [ROADMAP.md](ROADMAP.md).
+> Atualizado em 2026-12-03. Registre aqui decisões tomadas e o estado atual; o plano de trabalho fica em [ROADMAP.md](ROADMAP.md).
 
 ## Cliente
 
 - **Macedo Neto | Advocacia Especializada** — escritório físico, nº **108C** (cidade/UF pendente; OABs do MA, mas há um livro da Constituição do **Piauí** numa sala → confirmar atuação no PI).
-- Advogados: Francimar Moura Macedo Neto (OAB/MA 31.307), Victor Felipe Teixeira (OAB/MA 31.375), Benedito Tomaz de Oliveira Neto (OAB/MA 30.308).
-- Instagram: @advocaciamacedoneto. WhatsApp/endereço/CNPJ/horário: **ainda não recebidos**.
+- **Advogado: só Francimar Moura Macedo Neto (OAB/MA 31.307).** Victor Felipe Teixeira e Benedito Tomaz de Oliveira Neto só alugam sala dele, não são do escritório: **não aparecem no site** (decisão do cliente, 2026-12-03). Textos no singular ("Advogado inscrito na OAB/MA").
+- Dados recebidos em 2026-12-03 (em `site.ts`): Rua Baima Serra, 108C, Centro — Lago da Pedra/MA; das 8h30 às 18h (dias da semana não informados); CNPJ 63.380.250/0001-09; e-mail macedonetoadvogado@gmail.com. Instagram: @advocaciamacedoneto. **WhatsApp ainda não recebido.**
+- **Outras áreas confirmadas pelo cliente:** Inventários e Regularização de imóveis (seção `#areas` na home, tom escuro, com WhatsApp por área; menu "Outras áreas"). Bancário/Contratos/Trabalho/Notarial/Consumidor/Família seguem sem confirmação.
+- **Salário-maternidade não tem carência para nenhuma segurada** (cliente, 2026-12-03): basta comprovar a qualidade de segurada na gestação/parto (rural: trabalho no campo nessa época). Não voltar a falar em "10 meses".
+- Tom de voz: o cliente pediu "Analisamos" no lugar de "A gente analisa" no hero.
 - **Inconsistência aberta:** a fachada lista Consumidor e Família; o documento de serviços lista Trabalho e Notarial/Registral. Lista final não confirmada.
 - 3 depoimentos (prints de WhatsApp: salário-maternidade, pensão por morte, aposentadoria) — transcritos em `docs/briefing-site.md`; **publicação depende de decisão do advogado (OAB) e autorização escrita (LGPD)**.
 

@@ -2,7 +2,7 @@
 /**
  * Gráfico "Quem tem direito ao salário-maternidade": os 120 dias como 120 pontos
  * (4 meses de 30) que se acendem em sequência, como dias passando (M7);
- * depois as situações que dão direito e o quadro da carência (0 × 10 meses).
+ * depois as situações que dão direito e o quadro "sem carência" (quem tem direito × o que comprovar).
  * O conteúdo é HTML real; os pontos são decorativos e o conjunto tem rótulo único.
  * ⚠ Textos a validar pelo escritório antes da publicação.
  */
@@ -29,11 +29,17 @@ const situacoes: { icon: IconName; titulo: string; texto: string }[] = [
   },
 ];
 
-const semCarencia = ["Empregada com carteira assinada", "Empregada doméstica", "Trabalhadora avulsa"];
-const comCarencia = [
+const seguradas = [
+  "Empregada com carteira assinada ou doméstica",
+  "Trabalhadora avulsa",
   "Autônoma ou MEI (contribuinte individual)",
   "Facultativa (por exemplo, dona de casa que contribui)",
-  "Trabalhadora rural (segurada especial): 10 meses de atividade no campo",
+  "Trabalhadora rural (segurada especial)",
+];
+const comprovar = [
+  "Estava contribuindo para o INSS na gestação ou no parto",
+  "Ou ainda mantinha a qualidade de segurada depois da última contribuição",
+  "Trabalhadora rural: trabalhava no campo nessa época",
 ];
 ---
 
@@ -75,18 +81,18 @@ const comCarencia = [
     <div class="carencia" data-reveal-group>
       <article class="carencia__col carencia__col--zero" data-reveal>
         <p class="carencia__num" aria-hidden="true">0</p>
-        <h4>Sem carência</h4>
-        <ul>{semCarencia.map((t) => <li><Icon name="check" size={20} />{t}</li>)}</ul>
+        <h4>Sem carência para ninguém</h4>
+        <ul>{seguradas.map((t) => <li><Icon name="check" size={20} />{t}</li>)}</ul>
       </article>
       <article class="carencia__col" data-reveal>
-        <p class="carencia__num" aria-hidden="true">10</p>
-        <h4>10 meses de carência</h4>
-        <ul>{comCarencia.map((t) => <li><Icon name="file" size={20} />{t}</li>)}</ul>
+        <p class="carencia__num" aria-hidden="true"><Icon name="file" size={52} /></p>
+        <h4>O que precisa comprovar</h4>
+        <ul>{comprovar.map((t) => <li><Icon name="file" size={20} />{t}</li>)}</ul>
       </article>
     </div>
     <p class="mat__nota" data-reveal>
-      Estava desempregada? Pode ter direito se ainda mantinha a qualidade de segurada. E, se o bebê nasceu antes do tempo,
-      a carência pode ser menor.
+      Não existe mais um número mínimo de contribuições. O que conta é ser segurada do INSS durante a gestação ou no parto.
+      Estava desempregada? Pode ter direito se ainda mantinha a qualidade de segurada.
     </p>
   </section>
 </div>
