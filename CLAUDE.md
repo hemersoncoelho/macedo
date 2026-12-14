@@ -64,7 +64,7 @@ Saída: `{"vw":390,"sw":390,"wide":[...]}` — `sw > vw` significa rolagem horiz
 
 - Público: idosos, rurais, PcD, celular simples em 3G/4G → corpo ≥ 18px, alvos ≥ 48px, WCAG 2.2 AA, linguagem simples.
 - **WhatsApp é o CTA nº 1** (`WhatsAppButton`, `whatsappUrl()` em `site.ts`). Verde `#1F7A4D` — o `#25D366` oficial com texto branco reprova contraste.
-- **OAB (Provimento 205/2021):** publicidade informativa; sem promessa de resultado, sem comparação, sem valores de causas. **Depoimentos** só com autorização escrita (LGPD), por iniciais, nunca print do WhatsApp.
+- **OAB (Provimento 205/2021):** publicidade informativa; sem promessa de resultado, sem comparação, sem valores de causas. **Depoimentos** só com autorização escrita (LGPD); prints do WhatsApp liberados pelo usuário em 2026-12-14, desde que sem nome, telefone ou foto do cliente.
 - Proibido: balança/martelo/colunas, azul-marinho genérico, carrossel automático, preloader, scroll sequestrado (Lenis), WhatsApp pulsando.
 - Não invente dados do escritório (anos de experiência, nº de clientes, cidade, "consulta grátis"); use `PENDENTE` e registre no ROADMAP.
 

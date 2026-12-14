@@ -2,6 +2,7 @@
 import Monogram from "../ui/Monogram.astro";
 import AntiScamNotice from "../ui/AntiScamNotice.astro";
 import { site } from "../../data/site";
+import letreiro from "../../assets/logo/letreiro.svg?url";
 
 const ano = new Date().getFullYear();
 ---
@@ -9,9 +10,8 @@ const ano = new Date().getFullYear();
 <footer class="ft tone-dark" id="contato">
   <div class="container ft__grid">
     <div class="ft__brand">
-      <Monogram size={56} />
-      <p class="ft__name">MACEDO NETO</p>
-      <p class="overline">Advocacia Especializada</p>
+      <Monogram size={80} />
+      <img class="ft__letreiro" src={letreiro} width="2644" height="378" alt={`${site.nome} — ${site.descritor}`} />
     </div>
 
     <div>
@@ -46,8 +46,8 @@ const ano = new Date().getFullYear();
 <style>
   .ft { padding-block: var(--space-9) var(--space-6); background: var(--color-bg); color: var(--color-text); }
   .ft__grid { display: grid; gap: var(--space-7); grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); }
-  .ft__brand { display: grid; gap: var(--space-2); justify-items: start; }
-  .ft__name { font-family: var(--font-display); font-weight: 600; letter-spacing: 0.08em; }
+  .ft__brand { display: grid; gap: var(--space-4); justify-items: center; align-content: start; width: fit-content; }
+  .ft__letreiro { width: 14rem; height: auto; }
   .ft__h { font-size: var(--text-small); letter-spacing: var(--tracking-overline); text-transform: uppercase; color: var(--color-text-muted); margin-bottom: var(--space-4); }
   .ft__list { display: grid; gap: var(--space-3); margin: 0; padding: 0; list-style: none; }
   .ft__link { display: inline-flex; align-items: center; min-height: var(--target-min); overflow-wrap: anywhere; }

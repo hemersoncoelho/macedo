@@ -76,7 +76,7 @@ Duas camadas (IBM Carbon): **produtivo** (interface, 120–300ms) e **expressivo
 
 | # | Elemento | Implementação |
 |---|---|---|
-| M1 | Monograma se desenha (1x/sessão) | `Monogram animate` + `.intro-seen` |
+| M1 | Monograma original revelado de cima para baixo (1x/sessão) | `Monogram animate` + `.intro-seen` |
 | M2 | Luz de LED na borda | classe `.led-frame` (`@property --led-angle`) |
 | M3 | Deriva do mármore | *fase 2* (só desktop) |
 | M4 | Divisor diagonal do "N" | `Divider` (`data-draw`) |
@@ -113,9 +113,9 @@ Clara, acolhedora, "você", frases curtas, termo popular + técnico ("auxílio-d
 
 ## 10. Pendências que afetam o DS
 
-- [ ] **Logo em SVG** — `Monogram.astro` é placeholder geométrico (bloqueia M1 final e favicon).
+- [x] **Logo original** (2026-12-14) — `src/assets/logo/`: `icone.svg` (monograma dourado), `letreiro.svg` (nome, branco), `selo.png` (selo circular do hero). Versões para fundo claro (petróleo/preto) em `assets/logp/`.
 - [ ] Foto em alta da **textura do mármore** — `.bg-marmore` é um gradiente provisório.
 - [ ] Retratos dos advogados (fundo liso, luz quente).
 - [ ] WhatsApp, endereço, CNPJ em `src/data/site.ts`.
 - [ ] Validar com o cliente: variação "Noite" (hero escuro) vs. "Dia".
-- [ ] Decisão sobre depoimentos (OAB/LGPD).
+- [x] Depoimentos em print do WhatsApp, sem nome/telefone/foto (2026-12-14). Falta autorização escrita (LGPD) e aval OAB.

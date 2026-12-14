@@ -1,17 +1,17 @@
 # MEMORY.md — contexto para as próximas sessões
 
-> Atualizado em 2026-12-03. Registre aqui decisões tomadas e o estado atual; o plano de trabalho fica em [ROADMAP.md](ROADMAP.md).
+> Atualizado em 2026-12-14. Registre aqui decisões tomadas e o estado atual; o plano de trabalho fica em [ROADMAP.md](ROADMAP.md).
 
 ## Cliente
 
 - **Macedo Neto | Advocacia Especializada** — escritório físico, nº **108C** (cidade/UF pendente; OABs do MA, mas há um livro da Constituição do **Piauí** numa sala → confirmar atuação no PI).
 - **Advogado: só Francimar Moura Macedo Neto (OAB/MA 31.307).** Victor Felipe Teixeira e Benedito Tomaz de Oliveira Neto só alugam sala dele, não são do escritório: **não aparecem no site** (decisão do cliente, 2026-12-03). Textos no singular ("Advogado inscrito na OAB/MA").
 - Dados recebidos em 2026-12-03 (em `site.ts`): Rua Baima Serra, 108C, Centro — Lago da Pedra/MA; das 8h30 às 18h (dias da semana não informados); CNPJ 63.380.250/0001-09; e-mail macedonetoadvogado@gmail.com. Instagram: @advocaciamacedoneto. **WhatsApp ainda não recebido.**
-- **Outras áreas confirmadas pelo cliente:** Inventários e Regularização de imóveis (seção `#areas` na home, tom escuro, com WhatsApp por área; menu "Outras áreas"). Bancário/Contratos/Trabalho/Notarial/Consumidor/Família seguem sem confirmação.
+- **Outras áreas confirmadas pelo cliente:** Inventários e Regularização de imóveis (seção `#areas` na home, tom escuro, com WhatsApp por área; menu "Outras áreas"). **Bancário, Contratos e Direito do Trabalho** entraram em 2026-12-14 a pedido do cliente (textos a validar). Notarial/Consumidor/Família seguem sem confirmação.
 - **Salário-maternidade não tem carência para nenhuma segurada** (cliente, 2026-12-03): basta comprovar a qualidade de segurada na gestação/parto (rural: trabalho no campo nessa época). Não voltar a falar em "10 meses".
 - Tom de voz: o cliente pediu "Analisamos" no lugar de "A gente analisa" no hero.
 - **Inconsistência aberta:** a fachada lista Consumidor e Família; o documento de serviços lista Trabalho e Notarial/Registral. Lista final não confirmada.
-- 3 depoimentos (prints de WhatsApp: salário-maternidade, pensão por morte, aposentadoria) — transcritos em `docs/briefing-site.md`; **publicação depende de decisão do advogado (OAB) e autorização escrita (LGPD)**.
+- 3 depoimentos (prints de WhatsApp: salário-maternidade, pensão por morte, aposentadoria) — transcritos em `docs/briefing-site.md`; **2026-12-14: usuário decidiu exibir os prints** (não têm nome, telefone nem foto). Os prints mostram frases de resultado ("deu tudo certo"): falta aval do advogado (OAB) e autorização escrita (LGPD). Cópias recortadas em `dark-disk/src/assets/depoimentos/`; o repositório no GitHub é **público**.
 
 ## Decisões já tomadas
 
@@ -42,6 +42,12 @@
 - **Verificação visual completa (2026-11-16):** 7 páginas × (390, 1366, reduce) ok. Para capturar a página inteira, rolar com `scrollTo({behavior:"instant"})` — o `scroll-behavior: smooth` do site faz a rolagem programática "pular" reveals no teste (falso alarme). O link "A r=400" no celular é o menu dentro do `<details>` fechado (invisível, não é bug). Em aberto (decisão do usuário): o `AntiScamNotice` aparece duas vezes seguidas na home e no hub (seção + rodapé).
 - **Página /escritorio + depoimentos (2026-11-16):** `src/pages/escritorio.astro` (topo → "Onde estamos" com a fachada M2 e infos de `site.ts` → "Por dentro" com 2 fotos → equipe → depoimentos → CTA). Na home: chamada "O escritório" + `Depoimentos` entre "Como funciona" e o FAQ; menu ganhou "O escritório". Fotos do site ficam em `dark-disk/src/assets/photos/` (versionadas; geradas com sharp a partir de `assets/fotos-hq`, que fica fora do git): fachada recortada só no letreiro (sem o reflexo), sala com os 2 retângulos azuis cobertos por um pedaço de mármore da esquerda. **Imagens só em WebP**: AVIF via WASM leva ~1 min por imagem e estoura o build. Depoimentos: trechos sobre o atendimento (frases de resultado cortadas por causa da OAB), identificados só pelo benefício; texto completo em `assets/depoimentos/transcricoes.md` (local).
 - Próxima tarefa: demais páginas de benefício (incapacidade, rural, reclusão, negado/cortado) ou SEO da Fase 3.
+
+## Logo (2026-12-14)
+
+- Originais do cliente em `assets/logp/` (fora do git): ícone, principal, secundária e sublogo, em dourado, branco, preto e petróleo. Cor de fundo da marca: petróleo `#213b48` (`icone.jpg`), usada só no favicon; a paleta do site continua grafite.
+- No site (`dark-disk/src/assets/logo/`): `icone.svg` (vértices e gradiente medidos no PNG), `letreiro.svg` (traçado com potrace) e `selo.png` (sublogo dourado, 960px). Cabeçalho e rodapé = ícone dourado + letreiro branco; hero desktop = selo.
+- `npx astro check` trava esperando instalar `@astrojs/check` (não é dependência); validar com `npm run build`.
 
 ## Fotos
 

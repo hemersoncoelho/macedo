@@ -28,6 +28,30 @@ const passos = [
 /** Outras áreas além do INSS. Informação geral, sem promessa de resultado (Provimento 205/2021). */
 const areas: { icon: IconName; titulo: string; pergunta: string; texto: string; whatsapp: string }[] = [
   {
+    icon: "credit-card",
+    titulo: "Direito Bancário",
+    pergunta: "Tem desconto ou cobrança do banco que você não reconhece?",
+    texto:
+      "Conferimos contratos, extratos e descontos no benefício ou no salário: empréstimo consignado, cartão, tarifas e juros. Explicamos o que está sendo cobrado e o que pode ser feito.",
+    whatsapp: "Olá! Gostaria de falar sobre um problema com banco ou empréstimo.",
+  },
+  {
+    icon: "file",
+    titulo: "Contratos",
+    pergunta: "Vai assinar um contrato ou o combinado não foi cumprido?",
+    texto:
+      "Escrevemos e revisamos contratos de compra e venda, aluguel, prestação de serviço e outros. Explicamos cada cláusula antes da assinatura e orientamos quando uma das partes não cumpre.",
+    whatsapp: "Olá! Gostaria de falar sobre um contrato.",
+  },
+  {
+    icon: "briefcase",
+    titulo: "Direito do Trabalho",
+    pergunta: "Saiu do emprego ou tem dúvida sobre os seus direitos?",
+    texto:
+      "Conferimos carteira assinada, verbas da rescisão, horas extras, férias, 13º e FGTS. Explicamos o que a lei prevê para a sua situação e os caminhos possíveis.",
+    whatsapp: "Olá! Gostaria de falar sobre uma questão de trabalho.",
+  },
+  {
     icon: "users",
     titulo: "Inventários",
     pergunta: "Alguém da família faleceu e deixou bens?",
@@ -104,9 +128,9 @@ const perguntas = [
         <SectionHeading
           overline="Outras áreas"
           title="Também cuidamos de"
-          lead="Além do INSS, o escritório atende questões de herança e de documentação de imóveis."
+          lead="Além do INSS, o escritório atende questões com bancos, contratos, trabalho, herança e documentação de imóveis."
         />
-        <div class="grid bloco" style="--grid-min: 19rem" data-reveal-group>
+        <div class="grid bloco areas__grid" style="--grid-min: 19rem" data-reveal-group>
           {areas.map((a) => (
             <article class="area" data-reveal>
               <Icon name={a.icon} size={32} />
@@ -196,9 +220,15 @@ const perguntas = [
 
   /* Outras áreas */
   .areas { background: var(--color-bg); }
+  /* 5 cartões: 3 em cima, 2 embaixo, sem buraco na grade */
+  @media (min-width: 64em) {
+    .areas__grid { grid-template-columns: repeat(6, 1fr); }
+    .areas__grid > .area { grid-column: span 2; }
+    .areas__grid > .area:nth-child(n + 4) { grid-column: span 3; }
+  }
   .area {
     display: grid;
-    align-content: start;
+    grid-template-rows: auto auto auto 1fr auto;
     justify-items: start;
     gap: var(--space-3);
     height: 100%;

@@ -7,6 +7,7 @@
 import Monogram from "../ui/Monogram.astro";
 import WhatsAppButton from "../ui/WhatsAppButton.astro";
 import { site } from "../../data/site";
+import letreiro from "../../assets/logo/letreiro.svg?url";
 
 interface NavItem {
   label: string;
@@ -31,11 +32,8 @@ const {
 <header class="hd tone-dark" data-site-header style="view-transition-name: site-header">
   <div class="container hd__inner">
     <a class="hd__brand" href="/" aria-label={`${site.nome} — ${site.descritor}, página inicial`}>
-      <Monogram size={40} />
-      <span class="hd__wordmark" aria-hidden="true">
-        <span class="hd__name">MACEDO NETO</span>
-        <span class="hd__desc">ADVOCACIA ESPECIALIZADA</span>
-      </span>
+      <Monogram size={52} class="hd__mono" />
+      <img class="hd__wordmark" src={letreiro} width="2644" height="378" alt="" />
     </a>
 
     <nav class="hd__nav" aria-label="Principal">
@@ -67,11 +65,10 @@ const {
   }
   .hd[data-compact] .hd__inner { min-height: 4rem; }
 
-  .hd__brand { display: flex; align-items: center; gap: var(--space-3); color: var(--prata-300); text-decoration: none; }
-  .hd__wordmark { display: grid; transition: opacity var(--dur-base) var(--ease-padrao); }
+  .hd__brand { display: flex; align-items: center; gap: var(--space-3); flex: none; text-decoration: none; }
+  .hd__brand :global(.hd__mono) { width: auto; height: 2.75rem; }
+  .hd__wordmark { width: 9.25rem; height: auto; transition: opacity var(--dur-base) var(--ease-padrao); }
   .hd[data-compact] .hd__wordmark { opacity: 0; pointer-events: none; }
-  .hd__name { font-family: var(--font-display); font-weight: 600; font-size: 1.125rem; letter-spacing: 0.08em; }
-  .hd__desc { font-family: var(--font-display); font-size: 0.625rem; letter-spacing: var(--tracking-overline); color: var(--prata-500); }
 
   .hd__nav { margin-left: auto; display: none; }
   .hd ul { display: flex; gap: var(--space-5); margin: 0; padding: 0; list-style: none; }
@@ -94,8 +91,17 @@ const {
   .hd__menu nav { position: absolute; left: 0; right: 0; top: 100%; padding: var(--space-5) var(--gutter); background: var(--grafite-950); border-bottom: var(--border-width) solid var(--color-border); }
   .hd__menu ul { flex-direction: column; gap: 0; }
 
-  @media (min-width: 60em) {
+  @media (max-width: 22.5em) {
+    .hd__inner { gap: var(--space-3); }
+    .hd__wordmark { width: 7.25rem; }
+  }
+  /* abaixo de 72em os 6 itens do menu não cabem em uma linha */
+  @media (min-width: 72em) {
     .hd__nav, .hd__cta { display: block; }
     .hd__menu { display: none; }
+  }
+  @media (min-width: 80em) {
+    .hd__brand :global(.hd__mono) { height: 3.25rem; }
+    .hd__wordmark { width: 12rem; }
   }
 </style>

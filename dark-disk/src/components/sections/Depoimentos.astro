@@ -1,10 +1,10 @@
 ---
 /**
- * Prova social: trechos de mensagens de clientes (src/data/depoimentos.ts).
+ * Prova social: prints das mensagens de clientes (src/data/depoimentos.ts).
  * Compartilhada pela home e por /escritorio. Ver avisos de LGPD/OAB no arquivo de dados.
  */
 import SectionHeading from "../ui/SectionHeading.astro";
-import Testimonial from "../ui/Testimonial.astro";
+import { Image } from "astro:assets";
 import { depoimentos } from "../../data/depoimentos";
 
 interface Props {
@@ -19,10 +19,21 @@ const { id = "depoimentos", alt = false } = Astro.props;
     <SectionHeading
       overline="Quem já passou por aqui"
       title="O que dizem os clientes"
-      lead="Trechos de mensagens que recebemos. Os nomes foram omitidos para preservar a privacidade de cada pessoa."
+      lead="Mensagens que recebemos pelo WhatsApp, sem nome nem telefone, para preservar a privacidade de cada pessoa."
     />
     <div class="dep grid" style="--grid-min: 18rem" data-reveal-group>
-      {depoimentos.map((d) => <Testimonial texto={d.texto} beneficio={d.beneficio} />)}
+      {depoimentos.map((d) => (
+        <figure class="dep__item" data-reveal>
+          <figcaption>{d.beneficio}</figcaption>
+          <Image
+            src={d.print}
+            widths={[480, 720, 1080]}
+            sizes="(min-width: 60em) 24rem, 92vw"
+            loading="lazy"
+            alt={`Print de conversa no WhatsApp. Mensagem do cliente: “${d.texto}”`}
+          />
+        </figure>
+      ))}
     </div>
   </div>
 </section>
@@ -30,5 +41,19 @@ const { id = "depoimentos", alt = false } = Astro.props;
 <style>
   .section--alt { background: var(--color-surface); }
   .dep { margin-top: var(--space-7); align-items: stretch; }
-  .section--alt .dep :global(.tm) { background: var(--color-bg); }
+  .dep__item { width: 100%; max-width: 27rem; margin: 0 auto; }
+  .dep__item figcaption {
+    margin-bottom: var(--space-3);
+    padding-left: var(--space-3);
+    border-left: 3px solid var(--color-accent);
+    font-family: var(--font-display);
+    font-weight: 600;
+  }
+  .dep__item :global(img) {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: var(--border-width) solid var(--color-border);
+    border-radius: var(--radius-md);
+  }
 </style>

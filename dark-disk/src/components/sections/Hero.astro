@@ -6,6 +6,8 @@
  * Conteúdo visível sem JS (ver global.css). Sem dados não confirmados
  * (anos de experiência, nº de clientes, "consulta grátis").
  */
+import { Image } from "astro:assets";
+import selo from "../../assets/logo/selo.png";
 import Monogram from "../ui/Monogram.astro";
 import Button from "../ui/Button.astro";
 import WhatsAppButton from "../ui/WhatsAppButton.astro";
@@ -43,7 +45,7 @@ const confianca: { icon: IconName; texto: string }[] = [
       </h1>
 
       <p class="lead hero__lead" data-reveal style="--i:2">
-        Analisamos o seu caso e explica, sem complicação, o que dá para fazer: aposentadoria, BPC/LOAS,
+        Analisamos o seu caso e explicamos, sem complicação, o que dá para fazer: aposentadoria, BPC/LOAS,
         pensão por morte, salário-maternidade e auxílio-doença.
       </p>
 
@@ -66,11 +68,9 @@ const confianca: { icon: IconName; texto: string }[] = [
       </nav>
     </div>
 
-    <!-- Painel decorativo: evoca a parede do escritório (mármore, letras de aço, LED quente) -->
+    <!-- Painel decorativo: evoca a parede do escritório (mármore, selo original da marca, LED quente) -->
     <div class="hero__painel led-frame" aria-hidden="true">
-      <Monogram size={200} animate class="hero__painel-mono" />
-      <p class="hero__painel-nome">MACEDO NETO</p>
-      <p class="hero__painel-desc">ADVOCACIA ESPECIALIZADA</p>
+      <Image src={selo} widths={[352, 704]} sizes="22rem" loading="lazy" class="hero__selo" alt="" />
     </div>
   </div>
 
@@ -142,9 +142,7 @@ const confianca: { icon: IconName; texto: string }[] = [
       justify-self: end;
       width: 100%;
       display: grid;
-      place-content: center;
-      justify-items: center;
-      gap: var(--space-3);
+      place-items: center;
       aspect-ratio: 4 / 5;
       max-height: 34rem;
       border: var(--border-width) solid var(--color-border);
@@ -171,22 +169,7 @@ const confianca: { icon: IconName; texto: string }[] = [
     }
     :global(.js:not(.motion-fallback)) .hero__painel:not(:global(.is-in))::after { opacity: 0; }
 
-    .hero__painel :global(.hero__painel-mono) { width: min(12.5rem, 60%); height: auto; }
-    .hero__painel-nome {
-      margin: var(--space-4) 0 0;
-      font-family: var(--font-display);
-      font-weight: 500;
-      font-size: 1.5rem;
-      letter-spacing: 0.14em;
-      color: var(--prata-300);
-    }
-    .hero__painel-desc {
-      margin: 0;
-      font-family: var(--font-display);
-      font-size: 0.75rem;
-      letter-spacing: var(--tracking-overline);
-      color: var(--prata-500);
-    }
+    .hero__painel :global(.hero__selo) { display: block; width: min(22rem, 78%); height: auto; }
   }
 
   @media (prefers-reduced-motion: reduce) {
