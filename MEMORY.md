@@ -6,12 +6,12 @@
 
 - **Macedo Neto | Advocacia Especializada** — escritório físico, nº **108C** (cidade/UF pendente; OABs do MA, mas há um livro da Constituição do **Piauí** numa sala → confirmar atuação no PI).
 - **Advogado: só Francimar Moura Macedo Neto (OAB/MA 31.307).** Victor Felipe Teixeira e Benedito Tomaz de Oliveira Neto só alugam sala dele, não são do escritório: **não aparecem no site** (decisão do cliente, 2026-12-03). Textos no singular ("Advogado inscrito na OAB/MA").
-- Dados recebidos em 2026-12-03 (em `site.ts`): Rua Baima Serra, 108C, Centro — Lago da Pedra/MA; das 8h30 às 18h (dias da semana não informados); CNPJ 63.380.250/0001-09; e-mail macedonetoadvogado@gmail.com. Instagram: @advocaciamacedoneto. **WhatsApp ainda não recebido.**
-- **Outras áreas confirmadas pelo cliente:** Inventários e Regularização de imóveis (seção `#areas` na home, tom escuro, com WhatsApp por área; menu "Outras áreas"). **Bancário, Contratos e Direito do Trabalho** entraram em 2026-12-14 a pedido do cliente (textos a validar). Notarial/Consumidor/Família seguem sem confirmação.
+- Dados recebidos em 2026-12-03 (em `site.ts`): Rua Baima Serra, 108C, Centro — Lago da Pedra/MA; das 8h30 às 18h (dias da semana não informados); CNPJ 63.380.250/0001-09; e-mail macedonetoadvogado@gmail.com. Instagram: @advocaciamacedoneto. WhatsApp: (99) 98432-9758 (recebido em 2026-12-14).
+- **Outras áreas confirmadas pelo cliente:** Inventários e Regularização de imóveis (seção `#areas` na home, tom escuro, com WhatsApp por área; menu "Outras áreas"). **Bancário, Contratos e Direito do Trabalho** entraram em 2026-12-14 a pedido do cliente (textos aprovados pelo Dr. Macedo). Notarial/Consumidor/Família seguem sem confirmação.
 - **Salário-maternidade não tem carência para nenhuma segurada** (cliente, 2026-12-03): basta comprovar a qualidade de segurada na gestação/parto (rural: trabalho no campo nessa época). Não voltar a falar em "10 meses".
 - Tom de voz: o cliente pediu "Analisamos" no lugar de "A gente analisa" no hero.
 - **Inconsistência aberta:** a fachada lista Consumidor e Família; o documento de serviços lista Trabalho e Notarial/Registral. Lista final não confirmada.
-- 3 depoimentos (prints de WhatsApp: salário-maternidade, pensão por morte, aposentadoria) — transcritos em `docs/briefing-site.md`; **2026-12-14: usuário decidiu exibir os prints** (não têm nome, telefone nem foto). Os prints mostram frases de resultado ("deu tudo certo"): falta aval do advogado (OAB) e autorização escrita (LGPD). Cópias recortadas em `dark-disk/src/assets/depoimentos/`; o repositório no GitHub é **público**.
+- 3 depoimentos (prints de WhatsApp: salário-maternidade, pensão por morte, aposentadoria) — transcritos em `docs/briefing-site.md`; **2026-12-14: usuário decidiu exibir os prints** (não têm nome, telefone nem foto). Os prints mostram frases de resultado ("deu tudo certo"): o usuário informou em 2026-12-14 que os clientes autorizaram e que o Dr. Macedo aprovou. Cópias recortadas em `dark-disk/src/assets/depoimentos/`; o repositório no GitHub é **público**.
 
 ## Decisões já tomadas
 

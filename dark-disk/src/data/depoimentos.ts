@@ -3,8 +3,8 @@
  * - Uso do print decidido pelo escritório em 2026-12-14.
  * - Só entra print SEM nome, telefone ou foto do cliente (privacidade/LGPD).
  * - `texto` = transcrição da mensagem do cliente; vira o texto alternativo da imagem.
- * PENDENTE antes de publicar: autorização escrita de cada cliente (LGPD) e aval do
- * advogado sobre as frases de resultado que aparecem nos prints (Provimento 205/2021).
+ * - Autorização dos 3 clientes e aprovação do advogado (Provimento 205/2021)
+ *   informadas em 2026-12-14. Depoimento novo exige as duas coisas de novo.
  */
 import type { ImageMetadata } from "astro";
 import aposentadoria from "../assets/depoimentos/aposentadoria.png";

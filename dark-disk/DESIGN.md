@@ -116,6 +116,6 @@ Clara, acolhedora, "você", frases curtas, termo popular + técnico ("auxílio-d
 - [x] **Logo original** (2026-12-14) — `src/assets/logo/`: `icone.svg` (monograma dourado), `letreiro.svg` (nome, branco), `selo.png` (selo circular do hero). Versões para fundo claro (petróleo/preto) em `assets/logp/`.
 - [ ] Foto em alta da **textura do mármore** — `.bg-marmore` é um gradiente provisório.
 - [ ] Retratos dos advogados (fundo liso, luz quente).
-- [ ] WhatsApp, endereço, CNPJ em `src/data/site.ts`.
+- [x] WhatsApp, endereço, CNPJ em `src/data/site.ts`.
 - [ ] Validar com o cliente: variação "Noite" (hero escuro) vs. "Dia".
-- [x] Depoimentos em print do WhatsApp, sem nome/telefone/foto (2026-12-14). Falta autorização escrita (LGPD) e aval OAB.
+- [x] Depoimentos em print do WhatsApp, sem nome/telefone/foto (2026-12-14). Clientes autorizaram e o advogado aprovou.

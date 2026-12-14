@@ -16,7 +16,7 @@
 - ✅ "Outras áreas" (`#areas`) — Bancário, Contratos, Trabalho (2026-12-14), Inventários e Regularização de imóveis (2026-12-03) · ⬜ páginas próprias; Notarial/Consumidor/Família ⛔ sem confirmação
 - ✅ "O escritório" — chamada na home (foto da sala com `data-reveal-clip` + `.led-frame`, M2) → página `/escritorio`
 - ✅ "Advogado" em `/escritorio#equipe` — `LawyerCard` só do Dr. Macedo (⛔ retrato e bio)
-- ✅ Prova social — `sections/Depoimentos.astro` (home + `/escritorio`), 3 prints do WhatsApp sem nome em `data/depoimentos.ts` (⛔ **autorização escrita dos 3 clientes antes de publicar**)
+- ✅ Prova social — `sections/Depoimentos.astro` (home + `/escritorio`), 3 prints do WhatsApp sem nome em `data/depoimentos.ts` (clientes autorizaram e advogado aprovou, 2026-12-14)
 - ✅ FAQ — `Accordion` + `AntiScamNotice`
 - ✅ CTA final (LED + marca d'água) · ⬜ mapa (⛔ endereço)
 - ✅ Verificação visual (2026-11-16): home, hub e 5 benefícios em 390px, 1366px e "reduzir movimento" — sem rolagem horizontal, todo conteúdo revelado. Corrigidos: breadcrumb desalinhado e links dos painéis do hub < 48px
@@ -43,11 +43,11 @@
 
 ## Pendências do cliente ⛔ (bloqueiam partes acima)
 - [x] **Logo original** (2026-12-14, PNGs em `assets/logp/`, vetorizados em `dark-disk/src/assets/logo/`)
-- [x] E-mail, CNPJ, endereço, cidade/UF, horário (2026-12-03) · [ ] **WhatsApp/telefone** e dias de atendimento
+- [x] E-mail, CNPJ, endereço, cidade/UF, horário (2026-12-03) · [x] WhatsApp (99) 98432-9758 (2026-12-14) · [ ] dias de atendimento
 - [ ] Lista final de áreas (Consumidor? Família? Notarial?)
 - [ ] Fotos: fachada sem reflexo, sala sem fita azul, recepção, retrato do Dr. Macedo + bio
 - [ ] Foto em alta da textura do mármore (substituir o gradiente `.bg-marmore`)
-- [x] Decisão sobre depoimentos (prints, 2026-12-14) · [ ] autorizações escritas dos 3 clientes + aval OAB; perfil no Google com avaliações?
+- [x] Decisão sobre depoimentos (prints, 2026-12-14) · [x] autorização dos 3 clientes + aprovação do advogado (2026-12-14); perfil no Google com avaliações?
 - [ ] Atua também no Piauí? Atende online/outras cidades?
 - [ ] O que pode ser dito sobre honorários / primeira conversa
 - [ ] Escolha da variação visual "Noite" vs "Dia"

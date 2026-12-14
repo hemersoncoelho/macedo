@@ -11,8 +11,9 @@ export interface Advogado {
 export const site = {
   nome: "Macedo Neto",
   descritor: "Advocacia Especializada",
-  // PENDENTE: número real do WhatsApp (formato internacional, só dígitos).
-  whatsapp: "5500000000000",
+  // Formato internacional, só dígitos (usado no link wa.me).
+  whatsapp: "5599984329758",
+  whatsappExibicao: "(99) 98432-9758",
   whatsappMensagemPadrao: "Olá! Gostaria de falar com um advogado do escritório Macedo Neto.",
   instagram: "https://www.instagram.com/advocaciamacedoneto/",
   endereco: "Rua Baima Serra, 108C, Centro — Lago da Pedra/MA",

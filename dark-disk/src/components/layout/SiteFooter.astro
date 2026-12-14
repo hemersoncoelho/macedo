@@ -1,7 +1,7 @@
 ---
 import Monogram from "../ui/Monogram.astro";
 import AntiScamNotice from "../ui/AntiScamNotice.astro";
-import { site } from "../../data/site";
+import { site, whatsappUrl } from "../../data/site";
 import letreiro from "../../assets/logo/letreiro.svg?url";
 
 const ano = new Date().getFullYear();
@@ -30,6 +30,7 @@ const ano = new Date().getFullYear();
     <div>
       <h2 class="ft__h">Contato</h2>
       <ul class="ft__list">
+        <li><a class="ft__link" href={whatsappUrl()} target="_blank" rel="noopener noreferrer">WhatsApp {site.whatsappExibicao}</a></li>
         <li><a class="ft__link" href={`mailto:${site.email}`}>{site.email}</a></li>
         <li><a class="ft__link" href={site.instagram} target="_blank" rel="noopener noreferrer">Instagram @advocaciamacedoneto</a></li>
       </ul>
